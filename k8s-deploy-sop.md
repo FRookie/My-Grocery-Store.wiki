@@ -193,6 +193,7 @@ Port Name : tcp80
 Publish the service port : 80  
 Protocol : TCP  
 Target Port : 80  
+
 ![29](https://github.com/FRookie/My-Grocery-Store/blob/master/29.png)
 :::
 ### 4.4. Add Ingress
@@ -204,9 +205,9 @@ Target Port : 80
 Name : XXX-frontend  
 Namespace : XXX  
 Choose Specify a hostname to use  
-Request Host : ecoprd.k8sprd-XXX.com  
+Request Host : XXX.k8sprd-XXX.com  
 Click +Service  
-Target : ccm-eco-frontend-svc  <- This Target is Manual Create Service name.  
+Target : XXX-frontend-svc  <- This Target is Manual Create Service name.  
 Port : 80  
 ![31](https://github.com/FRookie/My-Grocery-Store/blob/master/31.png)
 :::
@@ -268,6 +269,7 @@ Please enter the following 'extra' attributes
 to be sent with your certificate request  
 A challenge password []: (Please refer Administrator密碼 document)  
 An optional company name []:XXX 
+
 ![42](https://github.com/FRookie/My-Grocery-Store/blob/master/42.png)
 :::
 ### 6.3. Request a certificate
@@ -286,16 +288,20 @@ Additional Attributes : san:dns=XXX.com
 :::
 ### 6.5 Add certificate
 :::note Click Resources > Secrets > Certificates > Add certificate
+
 ![43](https://github.com/FRookie/My-Grocery-Store/blob/master/46.png)
 :::
 :::note Click Resources > Secrets > Certificates > Add certificate
+
 ![44](https://github.com/FRookie/My-Grocery-Store/blob/master/47.png)
 :::
 ### 6.6 Edit portal ingress
 :::note Click Edit
+
 ![45](https://github.com/FRookie/My-Grocery-Store/blob/master/48.png)
 :::
 :::note Choose smartplm certificate 
+
 ![46](https://github.com/FRookie/My-Grocery-Store/blob/master/49.png)
 :::
 
