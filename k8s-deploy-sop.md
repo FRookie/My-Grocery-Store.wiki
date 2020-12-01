@@ -7,7 +7,7 @@ sidebar_label: XXX Kubernetes Deploy SOP
 > Please make sure all configured URL is working with backend before start.
 
 ## 1. Login
-![1](../picture/1.png)
+![1](https://github.com/FRookie/My-Grocery-Store/blob/master/picture/1.png)
 
 ## 2. Add Namespace
 :::note  Click add Namespace
